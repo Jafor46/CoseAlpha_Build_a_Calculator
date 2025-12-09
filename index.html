@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator</title>
+    <!-- CSS File link Start -->
+    <link rel="stylesheet" href="style.css">
+    <!-- CSS File link End -->
+</head>
+
+<body>
+    
+    <div class="container">
+
+        <!-- Display Screen -->
+        <input id="display-screen" type="text" disabled>
+
+        <!-- Buttons -->
+        <div class="container-button">
+
+            <div class="button-screen-1st-layer">
+                <button class="button" onclick="Reset()">C</button>
+                <button class="button" onclick="Cut()">X</button>
+                <button class="button" onclick="Calculation('%')">%</button>
+                <button class="button" onclick="Calculation('/')">/</button>
+            </div>
+
+            <div class="button-screen-2nd-layer">
+                <button class="button" onclick="Calculation('7')">7</button>
+                <button class="button" onclick="Calculation('8')">8</button>
+                <button class="button" onclick="Calculation('9')">9</button>
+                <button class="button" onclick="Calculation('*')">*</button>
+            </div>
+
+            <div class="button-screen-3rd-layer">
+                <button class="button" onclick="Calculation('4')">4</button>
+                <button class="button" onclick="Calculation('5')">5</button>
+                <button class="button" onclick="Calculation('6')">6</button>
+                <button class="button" onclick="Calculation('-')">-</button>
+            </div>
+
+            <div class="button-screen-4th-layer">
+                <button class="button" onclick="Calculation('1')">1</button>
+                <button class="button" onclick="Calculation('2')">2</button>
+                <button class="button" onclick="Calculation('3')">3</button>
+                <button class="button" onclick="Calculation('+')">+</button>
+            </div>
+
+            <div class="button-screen-last-layer">
+                <div class="part-1">
+                    <button class="button" style="width: 90%;" onclick="Calculation('0')">0</button>
+                </div>
+
+                <div class="part-2">
+                    <button class="button" onclick="Calculation('.')">.</button>
+                    <button class="button" onclick="Answer()">=</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!-- JavaScript File link Start -->
+    <script src="code.js"></script>
+    <!-- JavaScript File link End -->
+
+</body>
+
+</html>
